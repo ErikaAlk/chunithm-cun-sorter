@@ -88,7 +88,7 @@ jobs:
             ### DGHub 联动（可选）
             下载 `cun_dghub_plugin_${{ steps.ver.outputs.tag }}.zip`，在 DGHub「插件中心 → 外部插件 → 导入 zip 包」安装；波形 / 强度在 DGHub 插件配置页调节，cun 侧只需在「配置 → DGHub 联动」开启。
 
-            详见仓库 [README](https://github.com/ErikaAlk/chunithm-cun-sorter#readme) 与[更新记录](https://github.com/ErikaAlk/chunithm-cun-sorter/blob/main/更新记录.md)。
+            详见仓库 [README](https://github.com/ErikaAlk/chunithm-cun-sorter#readme) 与[更新记录](https://github.com/ErikaAlk/chunithm-cun-sorter/blob/main/CHANGELOG.md)。
           files: |
             ${{ steps.pack.outputs.setup }}
             ${{ steps.pack.outputs.plugin }}
